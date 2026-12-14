@@ -7,5 +7,5 @@
 
 <p align="center">Projects, writing, and film photos all live at <b><a href="https://www.zigao.wang">www.zigao.wang</a></b>.</p>
 
-<p align="center"><sub>Updated by hand, every day since 2023 · <b>2026-12-13
+<p align="center"><sub>Updated by hand, every day since 2023 · <b>2026-12-14
 </b></sub></p>
